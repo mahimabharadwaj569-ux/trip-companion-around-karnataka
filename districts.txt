@@ -1,0 +1,31 @@
+Bagalkot|Badami Cave Temples|Aihole|Pattadakal
+Ballari|Ballari Fort|Sanganakal|Kumaraswamy Temple
+Belagavi|Belagavi Fort|Gokak Falls|Saundatti Yellamma Temple
+Bengaluru Rural|Devanahalli Fort|Nandi foothills|Ghati Subramanya Temple
+Bengaluru Urban|Lalbagh Botanical Garden|Bengaluru Palace|Cubbon Park
+Bidar|Bidar Fort|Bahmani Tombs|Gurudwara Nanak Jhira Sahib
+Chamarajanagar|Bandipur National Park|Biligiriranga Hills|Male Mahadeshwara Hills
+Chikkaballapura|Nandi Hills|Bhoga Nandeeshwara Temple|Skandagiri
+Chikkamagaluru|Mullayanagiri|Baba Budangiri|Sringeri
+Chitradurga|Chitradurga Fort|Chandravalli Caves|Jogimatti
+Dakshina Kannada|Mangaluru beaches|Kudroli Temple|Pilikula
+Davanagere|Kunduvada Lake|Shanti Sagara|Harihar Temple
+Dharwad|Unkal Lake|Nrupatunga Hill|Dharwad Fort
+Gadag|Trikuteshwara Temple|Lakkundi|Veera Narayana Temple
+Hassan|Belur Chennakeshava Temple|Halebidu|Shravanabelagola
+Haveri|Bankapura Fort|Galageshwara Temple|Ranebennur Blackbuck Sanctuary
+Kalaburagi|Kalaburagi Fort|Khaja Bande Nawaz Dargah|Sharana Basaveshwara Temple
+Kodagu|Abbey Falls|Raja's Seat|Talacauvery
+Kolar|Kolaramma Temple|Someshwara Temple|Antargange
+Koppal|Koppal Fort|Anegundi|Huligi Temple
+Mandya|Brindavan Gardens|Ranganathittu Bird Sanctuary|Melukote
+Mysuru|Mysuru Palace|Chamundi Hill|Devaraja Market
+Raichur|Raichur Fort|Lingasugur|Maski
+Ramanagara|Ramanagara Hills|Kanva Reservoir|Shivaganga foothills
+Shivamogga|Jog Falls|Sakrebailu Elephant Camp|Keladi
+Tumakuru|Siddara Betta|Devarayanadurga|Goravanahalli Temple
+Udupi|Sri Krishna Temple|Malpe Beach|St Mary's Island
+Uttara Kannada|Gokarna Beach|Dandeli|Yana Caves
+Vijayanagara|Hampi|Vittala Temple|Hemakuta Hill
+Vijayapura|Gol Gumbaz|Ibrahim Rauza|Gagan Mahal
+Yadgir|Yadgir Fort|Shorapur|Bonal Bird Sanctuary
